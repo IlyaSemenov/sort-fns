@@ -1,6 +1,6 @@
 {
   "name": "sort-fns",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Composable, type-safe comparators for native Array sort() and toSorted()",
   "homepage": "https://github.com/IlyaSemenov/sort-fns#readme",
   "bugs": "https://github.com/IlyaSemenov/sort-fns/issues",
