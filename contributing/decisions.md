@@ -2,6 +2,7 @@
 
 ## API
 
+- [by and desc without asc](decisions/api/by-and-desc-without-asc.md): `by` for the ascending order rather than an alias `asc` or the pair `asc` and `desc`.
 - [Multiple keys through chain](decisions/api/multiple-keys-through-chain.md): `chain(by("a"), by("b"))` rather than a shorthand `by("a", "b")` or keys in `chain`.
 - [Placement of missing values as an option](decisions/api/nulls-as-option.md): the `nulls` option rather than a composable helper or missing values always last.
 - [Missing values compare greater than present values](decisions/api/missing-values-last.md): rather than less, ranked among themselves, or coerced.
