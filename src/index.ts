@@ -1,0 +1,5 @@
+export { by, desc } from "./by"
+export type { By, ByArgument, ByOptions, Nulls } from "./by"
+export { compare } from "./compare"
+export type { Comparable, Comparator } from "./compare"
+export { chain, reverse } from "./compose"
