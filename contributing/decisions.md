@@ -5,6 +5,7 @@
 - [Multiple keys through chain](decisions/api/multiple-keys-through-chain.md): `chain(by("a"), by("b"))` rather than a shorthand `by("a", "b")` or keys in `chain`.
 - [Placement of missing values as an option](decisions/api/nulls-as-option.md): the `nulls` option rather than a composable helper or missing values always last.
 - [Missing values compare greater than present values](decisions/api/missing-values-last.md): rather than less, ranked among themselves, or coerced.
+- [Selectors run on every comparison](decisions/api/selectors-on-every-comparison.md): users compute expensive values before sorting, rather than a memoizing selector or a function that sorts the array.
 
 ## Types
 

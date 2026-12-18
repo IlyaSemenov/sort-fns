@@ -59,7 +59,15 @@ users.toSorted(by(user => user.profile.name))
 users.toSorted(desc(user => user.posts.length))
 ```
 
-The selector runs twice per comparison, so keep it cheap.
+The selector runs for both items of every comparison, about 17 times per item when sorting 1,000 items, so keep it cheap.
+Compute outside the selector what does not depend on the item, and compute an expensive value once per item before sorting:
+
+```ts
+const sorted = users
+  .map(user => ({ user, score: computeScore(user) }))
+  .sort(desc("score"))
+  .map(entry => entry.user)
+```
 
 ## Compare with a custom comparator
 
