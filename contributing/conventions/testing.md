@@ -8,6 +8,7 @@
 - Keep a test helper that builds or reads internals beside them in `src/<module>/testing.ts`, so that nothing outside `src/` imports from `src/`.
 - Keep integration and package-boundary tests in `tests/`, importing the package by name: they see only the public API.
   The test configuration resolves the name to `src/`, and only the package test checks the build; [a decision](../decisions/testing/package-tests-on-sources.md) weighs the alternatives.
+- Add a scenario to the package test only if it can pass on the sources and fail because of how the package is built, published, installed, resolved, or imported; npm-consumer's [guide to choosing what to test](https://github.com/IlyaSemenov/npm-consumer#choosing-what-to-test) lists such scenarios.
 - Give each kind of test a file suffix that tells which script runs it:
   - `*.test.ts`: runtime tests, which the `test` script runs.
   - `*.type-test.ts`: compile-only type tests, which only the `types` script checks.
